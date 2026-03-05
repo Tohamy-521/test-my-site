@@ -1,0 +1,135 @@
+:root {
+    --main-color: #18aaff;
+    --background-color: gray;
+    --White-color: white;
+    --black-color: black;
+    --blure-button: #ffffff33;
+    --dark-white: #ccc;
+    --light-mode: white;
+    /* light-mode */
+    --box-shadow1: #00000028;
+    --box-shadow2: #0000000d;
+    --box-shadow3: #ffffffe6;
+}
+.light-mode {
+    background-color: white;
+}
+/* Start Header */
+.light-mode header{
+    box-shadow:
+    inset 20px 20px 20px var(--box-shadow1),
+    20px 20px 20px var(--box-shadow2),
+    20px 20px 30px var(--box-shadow2),
+    inset -20px -20px 25px var(--box-shadow3);
+    backdrop-filter: blur(10px);
+    background-color: #ffffff48;
+}
+.light-mode ul > li > a{
+    color: var(--main-color);
+}
+.light-mode ul > li > a span,
+.light-mode ul button::after {
+    background: linear-gradient(to bottom, transparent, transparent,transparent, var(--White-color), var(--White-color));
+}
+.light-mode   header>.hamburger > div > div{
+    background-color: var(--main-color);
+}
+/* End Header */
+/*============================================================================= */
+/* Start Section-1 */
+.light-mode .sec-1{
+    background: linear-gradient(to left, var(--White-color), var(--main-color), var(--White-color), var(--White-color));
+}
+.light-mode .container-1 > .div-photo > img{
+    filter: drop-shadow(0px 0px 1px var(--black-color));
+}
+/* End Section-1 */
+/*============================================================================= */
+/* Start Section2 */
+.light-mode .my-name > p{
+    color: var(--background-color);
+}
+.light-mode h2{
+    box-shadow:
+    inset 2px 5px 11px #0000001e,
+    15px 10px 25px var(--box-shadow2),
+    15px 10px 25px var(--box-shadow2),
+    inset -20px -20px 25px var(--White-color);
+    background: linear-gradient(to left, #e2e2e2, var(--main-color), #e2e2e2, #e2e2e2);
+}
+/* End Section-2 */
+/*============================================================================= */
+/* Start Section- */
+
+
+
+
+/* End Section- */
+/*============================================================================= */
+/* Start Section-6 */
+
+
+
+
+
+/* End Section-6 */
+/*============================================================================= */
+/* Start Section-7 */
+.light-mode .form {
+    background-color: #e2e2e2;
+    box-shadow: 
+    inset 20px 20px 20px #0000000d,
+    25px 35px 20px #0000000d,
+    25px 30px 30px #0000000d,
+    inset -20px -20px 25px #ffffffe6;
+}
+.light-mode .login-box {
+    h3 {
+        color: var(--background-color);
+    }
+}
+.light-mode .input-box {
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        box-shadow: inset 2px 5px 10px #0000001e;
+        caret-color: var(--background-color);
+        color: var(--background-color);
+    }
+    textarea {
+        border-radius: 25% 70% 54% 45% / 33% 57% 32% 62%;
+    }
+}
+.light-mode input~label {
+    color: var(--background-color);
+}
+.light-mode textarea {
+    &::placeholder {
+        color: var(--background-color);
+    }
+}
+.light-mode input.active~label {
+    background-color: #e2e2e2;
+}
+
+.light-mode .reset button {
+    background-color: var(--main-color);
+    box-shadow:
+    15px 20px 15px #01b4ff1a,
+    15px 25px 25px #01b4ff1a,
+    inset -10px -10px 15px white;
+}
+.light-mode .send button {
+    background-color: var(--main-color);
+    box-shadow:
+    15px 20px 15px #01b4ff1a,
+    15px 25px 25px #01b4ff1a,
+    inset -10px -10px 15px white;
+}
+.light-mode .text-contain-7 {
+    color: var(--background-color);
+}
+.light-mode .icon-social {
+    background-color: var(--main-color);
+}
+/* End light-mode */
